@@ -1,0 +1,4 @@
+:HL["/ovallabs-preview/old-site/_next/static/chunks/d701f737a12ba65f.css","style"]
+:HL["/ovallabs-preview/old-site/_next/static/media/07454f8ad8aaac57-s.p.fc65572f.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ovallabs-preview/old-site/_next/static/media/b5893709a5ec98ee-s.p.54ba130b.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"buildId":"fduVYSac-m314C2WAHU9d","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"centauri","paramType":null,"paramKey":"centauri","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
